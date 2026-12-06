@@ -19,5 +19,9 @@
       "type": "streamable-http",
       "url": "https://mcp.neurohome.us/neuro-home/mcp"
     }
-  ]
+  ],
+  "repository": {
+    "url": "https://github.com/Neurlead/neuro-home-mcp",
+    "source": "github"
+  }
 }
